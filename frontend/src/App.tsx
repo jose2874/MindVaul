@@ -2,6 +2,7 @@
 import type { Note } from './types';
 import Header from './components/Header';
 import NoteList from './components/NoteList';
+import NoteStats from './components/NoteStats';
 import TaskCard from './components/TaskCard';
 
 const sampleNotes: Note[] = [
@@ -16,6 +17,7 @@ export default function App() {
       <Header />
       <main>
         <NoteList notes={sampleNotes} />
+        <NoteStats notes={sampleNotes} />
         <TaskCard task={{ id: 1, title: 'Repassar JSX', done: false }} />
       </main>
     </>
