@@ -1,0 +1,25 @@
+/* frontend/src/styles/palette.css */
+:root {
+  /* Colors primaris */
+  --color-primary: hsl(220, 80%, 45%);
+  --color-primary-light: hsl(220, 80%, 92%);
+  --color-primary-dark: hsl(220, 80%, 30%);
+
+  /* Colors neutres */
+  --color-bg: hsl(220, 20%, 97%);
+  --color-surface: hsl(0, 0%, 100%);
+  --color-border: hsl(220, 15%, 85%);
+  --color-text: hsl(220, 25%, 12%);
+  --color-text-soft: hsl(220, 15%, 38%);
+
+  /* Colors semàntics */
+  --color-success: hsl(142, 65%, 35%);
+  --color-error: hsl(0, 75%, 45%);
+  --color-warning: hsl(38, 90%, 45%);
+
+  /* Colors per etiqueta */
+  --color-tag-frontend: hsl(210, 70%, 35%);
+  --color-tag-backend: hsl(145, 70%, 35%);
+  --color-tag-disseny: hsl(285, 70%, 35%);
+  --color-tag-general: hsl(25, 70%, 35%);
+}

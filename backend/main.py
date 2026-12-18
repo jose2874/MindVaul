@@ -25,6 +25,7 @@ def read_root():
 @app.get("/health")
 def health_check(response: Response, session: Session = Depends(get_session)):
     try:
+        # session.execute(text("SELECT 1"))
         session.execute(text("SELECT 1"))
     except SQLAlchemyError:
         response.status_code = 503

@@ -4,15 +4,18 @@ import NoteCard from './NoteCard';
 
 interface NoteListProps {
   notes: Note[];
+  onDelete?: (id: number) => void;
 }
 
-export default function NoteList({ notes }: NoteListProps) {
+export default function NoteList({ notes, onDelete }: NoteListProps) {
   return (
-    <section className="note-list" aria-label="Llista de notes">
+    <section aria-label="Llista de notes" className="note-list">
       {notes.length === 0 ? (
         <p>Encara no tens cap nota</p>
       ) : (
-        notes.map((note) => <NoteCard key={note.id} note={note} />)
+        notes.map((note) => (
+          <NoteCard key={note.id} note={note} onDelete={onDelete} />
+        ))
       )}
     </section>
   );

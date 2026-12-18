@@ -32,3 +32,14 @@
 1. **Cerca instantània i filtratge per etiquetes (`tag`) sempre visibles:** Implementar un camp de cerca en temps real i filtres ràpids per etiqueta a la capçalera perquè l'usuari localitzi qualsevol nota o tasca en segons sense haver de llegir llistes llargues.
 2. **Targetes escanejables amb jerarquia visual clara:** Limitar la quantitat de text visible a la vista de llista (`NoteCard` i `TaskCard`) mostrant títol concís, etiqueta destacada i resum breu, evitant blocs de text excessivament grans o densos en pantalles mòbils.
 3. **Validació preventiva i flux d'entrada en un sol pas:** Permetre crear o editar notes i tasques des d'un formulari directe sense fragmentar l'acció en múltiples pantalles, validant els camps obligatoris abans de l'enviament i mantenint la paritat funcional completa entre mòbil i escriptori.
+
+## 6. Comparació amb Notion
+
+| Criteri | MindVault | Notion |
+| :--- | :--- | :--- |
+| **Estructura i simplicitat** | Interfície minimalista enfocada directament a notes i tasques sense distraccions. | Eina molt completa però amb una corba d'aprenentatge inicial més elevada per la quantitat de menús i opcions. |
+| **Velocitat de càrrega** | Lleugera i ràpida, orientada a una gestió àgil des del navegador. | Més pesada en obrir espais de treball amb moltes bases de dades i blocs incrustats. |
+| **Gestió de tasques i notes** | Vista directa i integrada de les notes amb etiquetes i tasques pendents o fetes. | Requereix configurar pàgines, taules o plantilles per relacionar notes i tasques de forma efectiva. |
+| **Personalització** | Disseny directe i coherent, pensat per no perdre temps configurant l'entorn. | Molt personalitzable (blocs, bases de dades, vistes), ideal per a equips però excessiu per a ús ràpid. |
+
+**Conclusió:** Tot i que Notion ofereix una flexibilitat enorme i funcions avançades per a projectes complexos, MindVault destaca per la seva simplicitat, immediatesa i baix esforç cognitiu, la qual cosa la fa més adequada per a usuaris que volen capturar notes i gestionar tasques diàries sense haver de configurar una estructura prèvia.
